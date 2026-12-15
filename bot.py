@@ -22,6 +22,7 @@ async def setup_hook():
     await bot.load_extension("cogs.economy")
     await bot.load_extension("cogs.chess")
     await bot.load_extension("cogs.ai")
+    await bot.load_extension("cogs.wordle")
 
 @bot.event
 async def on_ready():
