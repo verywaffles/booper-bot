@@ -48,7 +48,7 @@ class Wordle(commands.Cog):
         )
     )
     async def daily_wordle(self):
-        CHANNEL_ID = 123456789012345678  # Replace with your channel ID
+        CHANNEL_ID = 1582547647191978105
 
         channel = self.bot.get_channel(CHANNEL_ID)
 
