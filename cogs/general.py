@@ -37,7 +37,7 @@ class General(commands.Cog):
         await ctx.send(random.choice(quotes))
 
     @commands.command()
-    async def ayan(self, ctx, *, question: str):
+    async def askshaan(self, ctx, *, question: str):
         match = re.match(r'^\s*(\d+(?:\.\d+)?)\s*([\+\-\*/])\s*(\d+(?:\.\d+)?)\s*$', question)
         if match:
             num1 = float(match.group(1))
@@ -52,13 +52,13 @@ class General(commands.Cog):
                 result = num1 * num2
             elif operator == '/':
                 result = num1 / num2 if num2 != 0 else "undefined (division by zero)"
-            await ctx.send(f"Ayan says: The answer is {result}.")
+            await ctx.send(f"Shaan says: The answer is {result}.")
         else:
             responses = [
-                f"Ayan says: '{question}' is a mystery even to the gods.",
-                f"Ayan says: I would answer, but that would break the simulation.",
-                f"Ayan says: Ask again when the moon is full.",
-                f"Ayan says: I know the answer, but I'm not telling 😏"
+                f"Shaan says: '{question}' is a mystery even to the gods.",
+                f"Shaan says: I would answer, but that would break the simulation.",
+                f"Shaan says: Ask again when the moon is full.",
+                f"Shaan says: I know the answer, but I'm not telling 😏"
             ]
             await ctx.send(random.choice(responses))
 
