@@ -38,11 +38,11 @@ class General(commands.Cog):
 
     @commands.command()
     async def ayan(self, ctx, *, question: str):
-        match = re.match(r'^\s*(\d+)\s*([\+\-\*/])\s*(\d+)\s*$', question)
+        match = re.match(r'^\s*(\d+(?:\.\d+)?)\s*([\+\-\*/])\s*(\d+(?:\.\d+)?)\s*$', question)
         if match:
-            num1 = int(match.group(1))
+            num1 = float(match.group(1))
             operator = match.group(2)
-            num2 = int(match.group(3))
+            num2 = float(match.group(3))
 
             if operator == '+':
                 result = num1 + num2
